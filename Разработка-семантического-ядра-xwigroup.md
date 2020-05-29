@@ -11,4 +11,4 @@
 [[https://github.com/staniadv/xwigroup/blob/master/attach/site_structure.pdf]]
 
 xlsx файл с ядром
-[[https://github.com/staniadv/xwigroup/blob/master/attach/semantic.xlsx]]
+[[https://github.com/staniadv/xwigroup/blob/master/attach/semantic.xlsx?raw=true]]
