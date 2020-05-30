@@ -1,6 +1,8 @@
 # XWIGROUP
 Сайт xwigroup.ru - приобретение и монтаж террасной доски.
 
+Актуальные проблемы [тут](https://github.com/staniadv/xwigroup/wiki/SEO.-Актуальные-проблемы)
+
 ## Разработка
 * Домен: xwigroup.ru
 * Регистратор: nic.ru
