@@ -4,14 +4,15 @@
 Актуальные проблемы [тут](https://github.com/staniadv/xwigroup/wiki/SEO.-Актуальные-проблемы)
 
 ## Разработка
-* Домен: xwigroup.ru
-* Регистратор: nic.ru
+* Домен: [xwigroup.ru](https://xwigroup.ru)
+* Регистратор: [nic.ru](https://nic.ru)
 * Технологии: wordpress, woocommerce, php, mysql, apache.
-* Хостинг: beget.ru
+* Хостинг: [beget.ru](https://beget.ru)
 * Почтовые ящики: -
 
-## Каталог товаров
-тут будет каталог товаров
+## Данные
+### Каталог товаров
+### Дерево категорий
 
 ## SEO
 SEO план [тут](https://github.com/staniadv/xwigroup/wiki/SEO-план-XWIGROUP)
