@@ -1,7 +1,7 @@
 # XWIGROUP
 Сайт xwigroup.ru - приобретение и монтаж террасной доски.
 
-[[https://github.com/staniadv/xwigroup/raw/master/attach/mainpage.png]]
+
 
 Актуальные проблемы [тут](https://github.com/staniadv/xwigroup/wiki/SEO.-Актуальные-проблемы)
 
