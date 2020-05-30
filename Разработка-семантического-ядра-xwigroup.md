@@ -8,6 +8,8 @@ https://wordstat.yandex.ru - подбор слов
 
 https://serpstat.com - многофункциональная seo платформа
 
+https://seranking.ru - аналог serpstat с более низкими тарифами
+
 ## Разработка
 
 Схема сайта pdf [тут](https://github.com/staniadv/xwigroup/raw/master/attach/site_structure.pdf)
