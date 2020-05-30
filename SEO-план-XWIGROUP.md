@@ -1,5 +1,5 @@
 # Чек лист
-Технические добработки seo сайта в [чек листе](https://github.com/staniadv/xwigroup/wiki/Чек-лист-seo-продвижения-xwigroup)
+Технические доработки seo сайта в [чек листе](https://github.com/staniadv/xwigroup/wiki/Чек-лист-seo-продвижения-xwigroup)
 
 # Разработка семантического ядра
 [Тут](https://github.com/staniadv/xwigroup/wiki/Разработка-семантического-ядра-xwigroup)
