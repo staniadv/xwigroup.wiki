@@ -10,6 +10,8 @@
 * Хостинг: beget.ru
 * Почтовые ящики: -
 
+## Каталог товаров
+тут будет каталог товаров
 
 ## SEO
 SEO план [тут](https://github.com/staniadv/xwigroup/wiki/SEO-план-XWIGROUP)
