@@ -10,5 +10,4 @@
 Схема сайта
 [[https://github.com/staniadv/xwigroup/raw/master/attach/site_structure.pdf]]
 
-xlsx файл с ядром
-[[https://github.com/staniadv/xwigroup/blob/master/attach/semantic.xlsx]]
+xlsx файл с семантическим ядром [тут](https://github.com/staniadv/xwigroup/blob/master/attach/semantic.xlsx?raw=true)
