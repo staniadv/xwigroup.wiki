@@ -4,6 +4,9 @@
 
 
 ## Инструментарий
+https://wordstat.yandex.ru - подбор слов
+
+https://serpstat.com - многофункциональная seo платформа
 
 ## Разработка
 
